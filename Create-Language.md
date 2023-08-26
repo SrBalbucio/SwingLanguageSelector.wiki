@@ -39,3 +39,9 @@ To retrieve a language use:
 ```java
 Language lang = langSelector.getLanguage(String: id);
 ```
+
+### setLanguage
+To set the language you should use this:
+```java
+langSelector.setLanguage(String: id);
+```
