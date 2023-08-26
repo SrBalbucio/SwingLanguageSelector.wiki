@@ -12,3 +12,8 @@ SwingUtilities.invokeLater(() -> {
      langSelector.addFrame(frame);
 });
 ```
+To create translatable components they should look like this:
+```java
+// Lang[<key>]
+JButton button = new JButton("Lang[button]");
+```
